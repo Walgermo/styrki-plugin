@@ -37,5 +37,5 @@ description: Reviews the user's own training from their Styrki account, such as 
 Few workouts, or a long break, means there is no clear trend. Say so. An empty answer means that nothing is logged, not
 that the user did not train.
 
-If health access is missing, say that it is off and how to turn it on: disconnect, connect again and tick it. Do not
+If health access is missing, say that it is off and how to turn it on: disconnect, connect again and leave it on. Do not
 push for it.

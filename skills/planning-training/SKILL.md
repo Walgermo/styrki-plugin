@@ -15,7 +15,7 @@ Call these together before suggesting anything:
 
 If there is an active program, plan around it. Do not replace it unless the user asks.
 
-Use `get_recovery_vitals` only if the user brings up sleep or recovery. It needs health access, which is off by default.
+Use `get_recovery_vitals` only if the user brings up sleep or recovery. It needs health access, which the user may have switched off.
 
 ## Plan a workout
 

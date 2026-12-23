@@ -24,7 +24,7 @@ Then connect and sign in to Styrki. In Claude Code, open `/mcp` and choose `styr
 | Plan workouts | Add, change and remove planned workouts | On |
 | Programs | Save, start, pause and skip | On |
 | Log workouts | Save finished workouts and import history | On |
-| Health data | Sleep, resting heart rate, HRV, body measurements | **Off** |
+| Health data | Sleep, resting heart rate, HRV, body measurements | On |
 
 You can switch off everything except reading. To change it later, disconnect and connect again.
 
