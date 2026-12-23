@@ -1,0 +1,12 @@
+{
+  "name": "styrki-plugin",
+  "description": "The Styrki plugin: plan, log and review your own training",
+  "owner": { "name": "Styrki", "url": "https://styrki.com" },
+  "plugins": [
+    {
+      "name": "styrki",
+      "source": "./",
+      "description": "Plan, log and review your training in your own Styrki account. Needs sign-in."
+    }
+  ]
+}
