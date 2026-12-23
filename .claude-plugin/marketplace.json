@@ -5,7 +5,7 @@
   "plugins": [
     {
       "name": "styrki",
-      "source": "./",
+      "source": "./plugin",
       "description": "Plan, log and review your training in your own Styrki account. Needs sign-in."
     }
   ]

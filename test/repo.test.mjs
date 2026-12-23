@@ -24,9 +24,9 @@ test("the skills only name tools that exist", () => {
     get_sleep_summary get_styrki_score get_training_profile get_volume_summary get_weekly_progress import_history
     list_frequent_exercises log_cardio_session log_session pause_program plan_workout preview_history_import resume_program
     search_exercises skip_program undo_skip_program update_planned_workout`.split(/\s+/)
-  const named = readdirSync(new URL("skills", root)).flatMap(
+  const named = readdirSync(new URL("plugin/skills", root)).flatMap(
     (skill) =>
-      read(`skills/${skill}/SKILL.md`).match(
+      read(`plugin/skills/${skill}/SKILL.md`).match(
         /\b(?:get|list|search|log|plan|update|cancel|create|activate|pause|resume|skip|undo|generate|preview|import)_[a-z_]+\b/g,
       ) ?? [],
   )
